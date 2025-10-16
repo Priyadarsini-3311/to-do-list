@@ -1,0 +1,65 @@
+.dashboard {
+  font-family: "Poppins", sans-serif;
+  background: #f9f9f9;
+  min-height: 100vh;
+  padding: 30px;
+  text-align: center;
+  color: #333;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+.pie-section {
+  margin: 20px auto;
+}
+
+.simple-circle {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  margin: 15px auto;
+  background: conic-gradient(#00C49F 50%, #FF4B4B 0);
+}
+
+.simple-legend {
+  font-size: 0.95rem;
+  margin-top: 10px;
+}
+
+.dot {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  margin-right: 6px;
+}
+
+.green {
+  background: #00C49F;
+}
+
+.red {
+  background: #FF4B4B;
+}
+
+/* Simple grid layout */
+.summary-section {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 30px;
+}
+
+.summary-item h3 {
+  margin-bottom: 8px;
+  font-size: 1.1rem;
+  color: #444;
+}
+
+.summary-item p {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #111;
+}

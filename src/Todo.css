@@ -1,0 +1,109 @@
+.box-model {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.mylogo {
+  color: #1e293b;
+  margin-bottom: 10px;
+}
+
+.box {
+  padding: 20px;
+  width: 80%;
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+  
+}
+
+.box input {
+  padding: 10px;
+  margin: 5px;
+  border-radius: 6px;
+  border: 1px solid #cbd5e1;
+  width: 35%;
+  font-family: 'Poppins', sans-serif;
+}
+
+.buttons {
+  margin-top: 10px;
+}
+
+.buttons button {
+  margin: 5px;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 500;
+  cursor: pointer;
+  font-family: 'Poppins', sans-serif;
+  transition: 0.3s;
+}
+
+.buttons button:nth-child(1) {
+  background-color: #10b639;
+  color: rgb(8, 8, 8);
+}
+
+.buttons button:nth-child(2) {
+  background-color: #830e63;
+  color: white;
+}
+
+.buttons button:nth-child(3) {
+  background-color: #ef4444;
+  color: white;
+}
+
+.buttons button:nth-child(4) {
+  background-color: #2b75dc;
+  color: white;
+}
+
+.buttons button:hover {
+  opacity: 0.9;
+}
+.hidden{
+  display: none;
+}
+
+/* Records Table  */
+
+.table {
+  margin: 20px auto;
+  width: 50%;
+  border-collapse: collapse;
+  font-family: 'Poppins', sans-serif;
+}
+
+.table th, .table td {
+  border: 1px solid #e0e4e5;
+  padding: 10px;
+  text-align: center;
+}
+
+.table th {
+  background-color:#1976d2;
+  color: #fbfdfe;
+}
+
+.table tr:nth-child(even) {
+  background-color: #fbfdfe;
+}
+
+.table button {
+  padding: 6px 12px;
+  border-radius: 4px;
+  border: none;
+  cursor: pointer;
+  color: white;
+}
+
+.table button:first-child {
+  background-color: #3b82f6;
+}
+
+.table button:last-child {
+  background-color: #ef4444;
+}
